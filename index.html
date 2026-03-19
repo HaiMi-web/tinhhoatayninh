@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Tinh Hoa Tây Ninh</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+/* HEADER */
+.banner{
+    position: relative;
+    background: url("https://i.postimg.cc/PrcVdnG8/IMG-20260319-090054.jpg") no-repeat center/cover;
+    height:350px;
+}
+
+.banner::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.banner h1{
+    position: relative;
+    color:white;
+    text-align:center;
+    top:40%;
+    font-size:60px;
+    text-shadow:2px 2px 10px black;
+}
+
+/* MENU */
+nav{
+    background:#2f5d34;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 20px;
+    text-decoration:none;
+}
+
+/* SECTION */
+.section{
+    padding:40px;
+    text-align:center;
+}
+
+/* CARD */
+.card{
+    display:inline-block;
+    width:250px;
+    margin:20px;
+    background:#f4f4f4;
+    border-radius:10px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#2f5d34;
+}
+
+/* LINK */
+a{
+    text-decoration:none;
+}
+
+/* MAP */
+.map-full{
+    width:100%;
+    overflow:hidden;
+    margin-top:20px;
+}
+
+.map-full img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+/* FOOTER */
+footer{
+    background:#2f5d34;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="banner">
+    <h1>TINH HOA TÂY NINH</h1>
+</header>
+
+<!-- MENU -->
+<nav>
+    <a href="#">Trang Chủ</a>
+    <a href="#dacsan">Đặc Sản</a>
+    <a href="#lienhe">Liên Hệ</a>
+</nav>
+
+<!-- GIỚI THIỆU -->
+<div class="section">
+    <h2>Giới thiệu</h2>
+    <p>
+        Tây Ninh nổi tiếng với Núi Bà Đen hùng vĩ và nền ẩm thực phong phú.
+    </p>
+</div>
+
+<!-- ĐẶC SẢN -->
+<div id="dacsan" class="section">
+    <h2>Đặc sản nổi bật</h2>
+
+    <a href="banhtrang.html">
+        <div class="card">
+            <img src="https://i.postimg.cc/TP1TMYbC/IMG-20260313-075059.jpg">
+            <h3>Bánh tráng phơi sương</h3>
+        </div>
+    </a>
+
+    <a href="muoitom.html">
+        <div class="card">
+            <img src="https://i.postimg.cc/W4FxwDgR/IMG-20260313-075427.jpg">
+            <h3>Muối tôm Tây Ninh</h3>
+        </div>
+    </a>
+
+    <a href="banhcanh.html">
+        <div class="card">
+            <img src="https://i.postimg.cc/SNmFbxF8/IMG-20260313-075425.jpg">
+            <h3>Bánh canh Trảng Bàng</h3>
+        </div>
+    </a>
+
+</div>
+
+<!-- LIÊN HỆ -->
+<div id="lienhe" class="section">
+    <h2>Liên hệ</h2>
+    <p>Email: tinhhoatayninh@gmail.com</p>
+    <p>SĐT: 0123 456 789</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>Bản đồ Tây Ninh</h3>
+
+    <div class="map-full">
+        <img src="https://i.postimg.cc/qq58w72Z/IMG-20260313-075919.jpg">
+    </div>
+
+    <p>Nhà sáng lập: Hải Mi</p>
+
+</footer>
+</body>
+</html>
